@@ -1,0 +1,51 @@
+title,type,skills,location,stipend
+Data Science Intern,Internship,"Python,SQL,Pandas,Statistics",Remote,15000
+Machine Learning Intern,Internship,"Python,Machine Learning,Scikit-Learn,Statistics",Bangalore,20000
+AI Research Intern,Research,"Python,Deep Learning,Research",Remote,25000
+Backend Developer Intern,Internship,"Python,Flask,SQL,Git",Remote,18000
+Software Developer Intern,Internship,"Java,DSA,OOP,Git",Pune,20000
+Frontend Developer Intern,Internship,"HTML,CSS,JavaScript,React",Remote,15000
+Full Stack Developer Intern,Internship,"React,Node.js,MongoDB,JavaScript",Remote,25000
+Cyber Security Intern,Internship,"Networking,Linux,Cybersecurity",Delhi,18000
+Cloud Computing Intern,Internship,"AWS,Docker,Linux",Remote,22000
+DevOps Intern,Internship,"Docker,Kubernetes,AWS,Linux",Bangalore,25000
+Data Analyst Intern,Internship,"Excel,SQL,Power BI,Python",Ahmedabad,18000
+Business Analyst Intern,Internship,"Excel,SQL,Power BI,Communication",Remote,15000
+Product Management Intern,Internship,"Communication,Analytics,Leadership",Mumbai,20000
+UI UX Design Intern,Internship,"Figma,Design,Wireframing",Remote,15000
+Research Assistant,Research,"Python,Statistics,Research",Ahmedabad,12000
+Open Source Contributor,Hackathon,"Git,GitHub,Python",Remote,0
+GSSoC Contributor,Hackathon,"Git,GitHub,Open Source",Remote,0
+Hackathon Participant,Hackathon,"Problem Solving,Programming,Teamwork",Remote,0
+AI Hackathon,Hackathon,"Python,Machine Learning,Deep Learning",Remote,0
+Web Development Hackathon,Hackathon,"HTML,CSS,JavaScript,React",Remote,0
+NLP Intern,Internship,"Python,NLP,Machine Learning",Remote,20000
+Computer Vision Intern,Internship,"Python,OpenCV,Deep Learning",Bangalore,25000
+Data Engineer Intern,Internship,"Python,SQL,ETL,Data Warehousing",Remote,25000
+Big Data Intern,Internship,"Hadoop,Spark,Python",Remote,25000
+Blockchain Intern,Internship,"Blockchain,Solidity,Ethereum",Remote,20000
+Android Developer Intern,Internship,"Java,Kotlin,Android Studio",Remote,18000
+iOS Developer Intern,Internship,"Swift,iOS",Remote,18000
+Game Developer Intern,Internship,"Unity,C#,Game Development",Remote,20000
+Embedded Systems Intern,Internship,"C,C++,Microcontrollers",Ahmedabad,18000
+IoT Intern,Internship,"IoT,Arduino,Sensors,C++",Remote,15000
+Robotics Intern,Internship,"Python,Robotics,ROS",Bangalore,22000
+QA Testing Intern,Internship,"Testing,Selenium,Automation",Remote,15000
+Site Reliability Intern,Internship,"Linux,Docker,Monitoring",Remote,22000
+Database Intern,Internship,"SQL,PostgreSQL,Database Design",Remote,18000
+FinTech Intern,Internship,"Python,Finance,SQL",Mumbai,25000
+Quantitative Analyst Intern,Internship,"Statistics,Python,Mathematics",Remote,30000
+Digital Marketing Intern,Internship,"SEO,Marketing,Analytics",Remote,10000
+Content Writer Intern,Internship,"Writing,Communication,Research",Remote,8000
+HR Intern,Internship,"Communication,Recruitment,Management",Remote,10000
+Operations Intern,Internship,"Management,Excel,Communication",Ahmedabad,12000
+Startup Fellow,Fellowship,"Leadership,Communication,Problem Solving",Remote,0
+Research Fellowship,Fellowship,"Research,Statistics,Analysis",Remote,0
+AI Fellowship,Fellowship,"Python,Machine Learning",Remote,0
+Data Science Fellowship,Fellowship,"Python,SQL,Statistics",Remote,0
+Competitive Programming Fellowship,Fellowship,"DSA,C++,Problem Solving",Remote,0
+Software Engineer Trainee,Job,"Java,DSA,OOP",Bangalore,45000
+Junior Data Analyst,Job,"SQL,Excel,Power BI",Ahmedabad,40000
+Junior ML Engineer,Job,"Python,Machine Learning",Remote,50000
+Graduate Software Engineer,Job,"Java,Python,Git",Pune,45000
+Associate Business Analyst,Job,"Excel,SQL,Analytics",Mumbai,42000
